@@ -10,7 +10,7 @@
 |---|---|---|
 | <img src="https://khaoula-arab.fr/IMAGE/Resto1.png" width="220"> | **[La Fleur du Désert](https://github.com/khaoula-146/la-fleur-du-desert)**<br>Projet freelance · 2026 | Application de click & collect et de livraison pour un restaurant de Caen, avec espace gérant en PWA. [Voir le site](https://fleur-du-desert.fr) |
 | <img src="https://khaoula-arab.fr/IMAGE/MB6.png" width="220"> | **[Marwa Beauty](https://github.com/khaoula-146/marwa-beauty)**<br>Stage · 2026 | Site vitrine d'un salon de beauté à Évry : mobile-first, SEO local, RGPD. [Voir le site](https://marwabeauty.fr) |
-| <img src="https://khaoula-arab.fr/IMAGE/apercu_portfolio.png" width="220"> | **[Portfolio](https://github.com/khaoula-146/portfolio)**<br>Personnel | Mon portfolio en français, anglais et espagnol. [Voir le site](https://khaoula-arab.fr) |
+| <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fkhaoula-arab.fr%2F?w=1200&h=675" width="220"> | **[Portfolio](https://github.com/khaoula-146/portfolio)**<br>Personnel | Mon portfolio en français, anglais et espagnol. [Voir le site](https://khaoula-arab.fr) |
 
 > Le code source de ces projets n'est pas public (projets clients). Je peux le présenter en entretien.
 
